@@ -88,7 +88,10 @@
       margin-top: 56px;
       color: var(--muted);
       font-size: 0.85rem;
+      line-height: 1.8;
     }
+    footer a { color: var(--muted); }
+    footer a:hover { color: var(--accent); }
   </style>
 </head>
 <body>
@@ -114,7 +117,10 @@
     </a>
   </main>
 
-  <footer>© <span id="year"></span> reillyl.com</footer>
+  <footer>
+    <a href="/privacy.html">Privacy Policy</a> &middot; <a href="/terms.html">Terms of Service</a><br>
+    © <span id="year"></span> reillyl.com
+  </footer>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

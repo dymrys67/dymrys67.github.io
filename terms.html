@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service - reillyl.com</title>
+  <meta name="description" content="Terms of Service for reillyl.com, Dungeon Legends and Vault Study Breaker." />
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --bg-glow: #14304a;
+      --card: #141821;
+      --card-border: #232a37;
+      --text: #e8ecf3;
+      --muted: #9aa4b6;
+      --accent: #f5b642;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(1200px 600px at 50% -10%, var(--bg-glow), transparent 60%), var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 48px 20px;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 36px clamp(20px, 5vw, 44px);
+    }
+    a { color: var(--accent); }
+    .back { display: inline-block; margin-bottom: 20px; text-decoration: none; font-size: 0.9rem; }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.4rem); letter-spacing: -0.02em; }
+    .updated { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+    h2 { font-size: 1.15rem; margin-top: 30px; margin-bottom: 8px; color: var(--accent); }
+    p, li { color: #cfd6e3; font-size: 0.97rem; }
+    p + p { margin-top: 10px; }
+    ul { margin: 8px 0 0 20px; }
+    li + li { margin-top: 6px; }
+    footer { text-align: center; margin-top: 28px; color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+    <main>
+    <a class="back" href="/">&larr; Back to reillyl.com</a>
+    <h1>Terms of Service</h1>
+    <div class="updated">Last updated: December 4, 2026</div>
+
+    <h2>The basics</h2>
+    <p>
+      reillyl.com hosts free study games, including
+      <a href="https://dungeons.reillyl.com">Dungeon Legends</a> and
+      <a href="https://vault.reillyl.com">Vault Study Breaker</a> (together, the "Games").
+      By using the Games you agree to these terms. If you don't agree, please don't use them.
+    </p>
+
+    <h2>Using the Games at school</h2>
+    <p>
+      The Games are made to help students study. Follow your school's rules and your teacher's instructions.
+      Where a game has a study mode, keep it on during school. If you turn it off, only play at home.
+    </p>
+
+    <h2>Accounts</h2>
+    <ul>
+      <li>You can play offline without an account, or sign in with Google to save progress to your account.</li>
+      <li>Keep your Google account secure. You are responsible for what happens on your account.</li>
+      <li>If you are under 13, use the Games with permission from a parent, guardian or your school.</li>
+    </ul>
+
+    <h2>Fair play</h2>
+    <p>Please don't:</p>
+    <ul>
+      <li>Cheat, edit your save or the game's code, or use bugs or scripts to get ahead, especially on leaderboards.</li>
+      <li>Try to access other players' accounts or data, or interfere with the Games or their servers.</li>
+      <li>Put offensive, hateful or inappropriate content in names or study decks.</li>
+    </ul>
+    <p>We may reset progress, remove leaderboard entries, or suspend accounts that break these rules.</p>
+
+    <h2>In-game items</h2>
+    <p>
+      Credits, items, crates and anything else you earn in the Games are just for fun. They have no real-world value,
+      can't be bought or sold for real money, and may change, be rebalanced or be reset as the Games are updated.
+    </p>
+
+    <h2>Your content</h2>
+    <p>
+      You keep ownership of study decks and questions you create. You let us store and display them in the Games so they
+      work for you. Only add content you have the right to use.
+    </p>
+
+    <h2>No guarantees</h2>
+    <p>
+      The Games are provided free and "as is", without warranties of any kind. They may change, have bugs,
+      lose data or go offline at any time. To the fullest extent the law allows, reillyl.com and its creators are not
+      liable for any damages from using, or not being able to use, the Games.
+    </p>
+
+    <h2>Privacy</h2>
+    <p>See our <a href="/privacy.html">Privacy Policy</a> for what information the Games collect and how it is used.</p>
+
+    <h2>Changes</h2>
+    <p>We may update these terms. If we do, we will change the date at the top of this page. Using the Games after that means you accept the new terms.</p>
+
+    <h2>Contact</h2>
+    <p>Questions? Contact the site owner through GitHub: <a href="https://github.com/dymrys67">github.com/dymrys67</a>.</p>
+  </main>
+  <footer><a href="/privacy.html">Privacy Policy</a> &middot; &copy; <span id="year"></span> reillyl.com</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
